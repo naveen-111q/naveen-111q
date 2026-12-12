@@ -44,7 +44,7 @@ status: "Open To Work"
 <table align="center" width="100%">
 <tr>
 <td align="center" width="15%"><b>Frontend</b></td>
-<td width="35%"><img src="https://skillicons.dev/icons?i=html,css,react&theme=light" width="90"/></td>
+<td width="35%"><img src="https://skillicons.dev/icons?i=html,css&theme=light" width="90"/></td>
 <td align="center" width="15%"><b>Languages</b></td>
 <td width="35%"><img src="https://skillicons.dev/icons?i=js,py,java,cpp&theme=light" width="120"/></td>
 </tr>
